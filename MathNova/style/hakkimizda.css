@@ -1,0 +1,138 @@
+body{
+    background-color: #D1D6EF;
+}
+nav{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: #32408F;
+    font-size: x-large;
+    
+}
+nav a:hover{
+    text-decoration: underline; 
+}
+.ayrac{
+    font-size: 40px;
+    margin: 0px 20px;
+}
+footer{
+    background-color: #32408F;
+    padding-top: 50px;
+}
+.center {
+    text-align: center;
+}
+
+/* BAŞLIK */
+.header {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.header h1 {
+    font-size: 45px;
+}
+
+.line {
+    width: 120px;
+    height: 4px;
+    background: #32408F;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+
+.section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+
+.card {
+    background: rgba(123, 153, 218, 0.637);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+    border: 3px solid rgba(255,255,255,0.1);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #1c2247;
+}
+
+
+.flex {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.icon {
+    font-size: 35px;
+    color: #32408F;
+}
+
+
+.team {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.member {
+    text-align: center;
+    background: #1b2350;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.member img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+
+.timeline {
+    border-left: 3px solid #3b82f6;
+    padding-left: 20px;
+}
+
+.timeline div {
+    margin-bottom: 20px;
+}
+
+
+.counters {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.counter h2 {
+    font-size: 40px;
+    color: #32408F;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.6s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+@media(max-width:600px){
+    .flex { flex-direction: column; }
+}

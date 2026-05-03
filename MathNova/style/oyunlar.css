@@ -1,0 +1,194 @@
+body{
+    background-color: #D1D6EF;
+}
+nav{
+    
+    background-color: #32408F;
+    font-size: x-large;
+    
+    
+}
+nav a:hover{
+    text-decoration: underline; 
+}
+.ayrac{
+    font-size: 40px;
+    margin: 0px 20px;
+}
+footer{
+    background-color: #32408F;
+    padding-top: 50px;
+}
+.center {
+    text-align: center;
+}
+/* BAŞLIK */
+.header {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.header h1 {
+    font-size: 45px;
+}
+
+.line {
+    width: 380px;
+    height: 4px;
+    background: #32408F;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+
+
+
+.math-game-wrapper {
+    max-width: 1700px;
+    margin: 100px auto;
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    border: 1px solid rgba(123, 153, 218, 0.637);
+}
+
+.game-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    background: #32408F;
+    padding: 5px;
+}
+
+.tab-link {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 8px;
+    opacity: 0.7;
+}
+
+.tab-link.active {
+    background: #ffffff;
+    color: #32408F;
+    opacity: 1;
+}
+
+.game-body {
+    padding: 40px;
+    text-align: center;
+}
+
+.game-section {
+    display: none;
+}
+
+.game-section.active {
+    display: block;
+}
+
+.game-title {
+    color: #32408F;
+    margin-bottom: 20px;
+}
+
+.display-box {
+    background: #D1D6EF;
+    color: #32408F;
+    font-size: 3rem;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 2px solid rgba(123, 153, 218, 0.637);
+    font-weight: 800;
+}
+
+.control-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+input[type="number"] {
+    width: 100px;
+    padding: 10px;
+    border: 2px solid #32408F;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.btn-main {
+    background: #32408F;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.btn-main:active {
+    transform: scale(0.95);
+}
+
+.score-text {
+    margin-top: 25px;
+    font-weight: bold;
+    color: #32408F;
+}
+
+.feedback-msg {
+    margin: 10px 0;
+    height: 20px;
+    color: #32408F;
+}
+.card {
+    background: #32408F;
+    color: white;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.card.flipped {
+    background: #ffffff;
+    color: #32408F;
+    border: 2px solid #32408F;
+}
+
+.card.matched {
+    background: #28a745;
+    visibility: hidden; 
+}
+
+.opt-btn {
+    background: rgba(123, 153, 218, 0.637);
+    border: 2px solid #32408F;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #32408F;
+}
+
+.opt-btn:hover {
+    background: #32408F;
+    color: white;
+}
+.display-box:hover {
+    background-color: rgba(123, 153, 218, 0.637);
+    transition: 0.2s;
+}

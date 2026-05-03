@@ -1,0 +1,148 @@
+body{
+    background-color: #D1D6EF;
+    margin: 0px;
+}
+nav{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: #32408F;
+    font-size: x-large;
+    
+}
+nav a:hover{
+    text-decoration: underline; 
+}
+.ayrac{
+    font-size: 40px;
+    margin: 0px 20px;
+}
+footer{
+    background-color: #32408F;
+    padding-top: 50px;
+}
+.center {
+    text-align: center;
+}
+
+
+.ders-listesi {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 35px;
+    padding: 60px 25px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* Kart Tasarımı */
+.ders-karti {
+    background: #ffffff;
+    border-radius: 28px;
+    border: 1px solid #D1D6EF;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    opacity: 0;
+    animation: girisEfekti 0.8s ease-out forwards;
+    animation-delay: calc(var(--delay) * 0.1s);
+    box-shadow: 0 10px 30px rgba(50, 64, 143, 0.05);
+}
+
+@keyframes girisEfekti {
+    from { opacity: 0; transform: translateY(50px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.ders-karti:hover {
+    transform: translateY(-15px);
+    border-color: #32408F;
+    box-shadow: 0 30px 60px rgba(50, 64, 143, 0.15);
+}
+
+.kart-icerik {
+    padding: 35px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Zorluk Etiketleri */
+.zorluk {
+    align-self: flex-start;
+    font-size: 0.7rem;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+.kolay { background: #e0fde8; color: #1b5e20; }
+.orta { background: #D1D6EF; color: #32408F; }
+.zor { background: #ffebee; color: #b71c1c; }
+
+.ders-ikonu {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    color: #32408F;
+}
+
+.ders-basligi {
+    color: #1a1f3c;
+    font-size: 1.6rem;
+    margin: 10px 0;
+    font-weight: 800;
+}
+
+.ders-aciklamasi {
+    color: #5c6799;
+    line-height: 1.7;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Örnek Soru Alanı */
+.ornek-kutu {
+    background: rgba(123, 153, 218, 0.637);
+    padding: 25px;
+    border-radius: 20px;
+    color: #1a1f3c;
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+    backdrop-filter: blur(5px);
+}
+
+.cevap-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: white;
+    color: #32408F;
+    padding: 8px 18px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* İlerleme Çubuğu */
+.ilerleme-kutusu { margin-top: auto; }
+.yuzde-text { font-size: 0.85rem; color: #32408F; font-weight: 700; }
+.bar-arkaplan { 
+    background: #D1D6EF; 
+    height: 12px; 
+    border-radius: 20px; 
+    margin-top: 10px;
+    overflow: hidden;
+}
+.bar-doluluk {
+    height: 100%;
+    background: #32408F;
+    width: 0;
+    transition: width 2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+    .ders-listesi { grid-template-columns: 1fr; padding: 20px; }
+    .ders-basligi { font-size: 1.4rem; }
+}
